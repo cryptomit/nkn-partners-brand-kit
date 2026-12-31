@@ -1,0 +1,683 @@
+{
+ "brand": "NKN Partners",
+ "descriptor": "Growth accelerator studio",
+ "tagline": "Your partners in victory",
+ "motto": {
+  "latin": "Amat Victoria Curam",
+  "english": "Victory loves preparation"
+ },
+ "site": "https://nkn.partners",
+ "contact": "n@nkn.partners",
+ "address": "RAKEZ Free Zone, Ras Al Khaimah, United Arab Emirates",
+ "themes": {
+  "night": {
+   "use": "Default. Screens, video, 3D, social.",
+   "colors": {
+    "ground": {
+     "value": "#12110D",
+     "hex": "#12110D",
+     "rgb": [
+      18,
+      17,
+      13
+     ],
+     "usage": "Page ground. Night is the default for screens, video and social; paper is for documents and print."
+    },
+    "band": {
+     "value": "#1F1E18",
+     "hex": "#1F1E18",
+     "rgb": [
+      31,
+      30,
+      24
+     ],
+     "usage": "The heavy strip that opens or closes a layout: footer band on night, header and footer bands on paper. Text on it is on-band."
+    },
+    "void": {
+     "value": "#0B0A08",
+     "hex": "#0B0A08",
+     "rgb": [
+      11,
+      10,
+      8
+     ],
+     "usage": "Behind the 3D world, video letterbox, end cards, loading veil. The darkest value. Never a text colour."
+    },
+    "text": {
+     "value": "#E0DECB",
+     "hex": "#E0DECB",
+     "rgb": [
+      224,
+      222,
+      203
+     ],
+     "usage": "Headings, wordmark and key lines on ground."
+    },
+    "text-body": {
+     "value": "rgba(224,222,203,0.76)",
+     "hex": "#AFAD9D",
+     "rgb": [
+      175,
+      173,
+      157
+     ],
+     "usage": "Running copy on ground."
+    },
+    "text-secondary": {
+     "value": "rgba(224,222,203,0.76)",
+     "hex": "#AFAD9D",
+     "rgb": [
+      175,
+      173,
+      157
+     ],
+     "usage": "Address lines and supporting copy on ground."
+    },
+    "text-muted": {
+     "value": "rgba(224,222,203,0.48)",
+     "hex": "#757368",
+     "rgb": [
+      117,
+      115,
+      104
+     ],
+     "usage": "Small capital labels and legal lines on ground. On night this is 4.0:1 on ground, as on the live site: keep it for labels a reader can skip, and use text-body for anything they must read."
+    },
+    "line": {
+     "value": "rgba(224,222,203,0.2)",
+     "hex": "#3B3A33",
+     "rgb": [
+      59,
+      58,
+      51
+     ],
+     "usage": "Hairlines, borders, dividers on ground."
+    },
+    "line-strong": {
+     "value": "rgba(224,222,203,0.48)",
+     "hex": "#757368",
+     "rgb": [
+      117,
+      115,
+      104
+     ],
+     "usage": "The border of the Enter button on night; the 2 px rule that opens a table on paper."
+    },
+    "terracotta": {
+     "value": "#C25A3A",
+     "hex": "#C25A3A",
+     "rgb": [
+      194,
+      90,
+      58
+     ],
+     "usage": "The accent: the 3 px bar under a header band, short rules, separator dots and stars, the small wreath Nike raises. As text only at 24 px and above; smaller text uses terracotta-text."
+    },
+    "terracotta-text": {
+     "value": "#DC7C5E",
+     "hex": "#DC7C5E",
+     "rgb": [
+      220,
+      124,
+      94
+     ],
+     "usage": "Terracotta for small text on ground: kickers and capital labels. Also the single ink of the company stamp on paper."
+    },
+    "gold": {
+     "value": "#E3B15A",
+     "hex": "#E3B15A",
+     "rgb": [
+      227,
+      177,
+      90
+     ],
+     "usage": "The highlight: the word VICTORIA in the motto, hover and pressed states, the focus ring, the marker on the numeral rail, document titles on a band. Reads on night ground, band and void. Never text on paper ground."
+    },
+    "gold-text": {
+     "value": "#E3B15A",
+     "hex": "#E3B15A",
+     "rgb": [
+      227,
+      177,
+      90
+     ],
+     "usage": "Roman numerals and small gold marks on ground."
+    },
+    "bone": {
+     "value": "#E0DECB",
+     "hex": "#E0DECB",
+     "rgb": [
+      224,
+      222,
+      203
+     ],
+     "usage": "The stone colour: emblem and wreath fill, the filled button on night, monument lettering."
+    },
+    "charcoal": {
+     "value": "#14130E",
+     "hex": "#14130E",
+     "rgb": [
+      20,
+      19,
+      14
+     ],
+     "usage": "Text on bone and gold fills."
+    },
+    "on-band": {
+     "value": "#E0DECB",
+     "hex": "#E0DECB",
+     "rgb": [
+      224,
+      222,
+      203
+     ],
+     "usage": "Text and emblem on band."
+    },
+    "button-fill": {
+     "value": "#E0DECB",
+     "hex": "#E0DECB",
+     "rgb": [
+      224,
+      222,
+      203
+     ],
+     "usage": "The filled button. On night it is bone, as on the site. The paper value is an addition for light screens: the documents have no buttons."
+    },
+    "button-text": {
+     "value": "#14130E",
+     "hex": "#14130E",
+     "rgb": [
+      20,
+      19,
+      14
+     ],
+     "usage": "The label on button-fill."
+    },
+    "on-band-muted": {
+     "value": "rgba(224,222,203,0.48)",
+     "hex": "#7C7A6E",
+     "rgb": [
+      124,
+      122,
+      110
+     ],
+     "usage": "Descriptor, page number and address on band."
+    },
+    "band-pattern": {
+     "value": "rgba(224,222,203,0.48)",
+     "hex": "#7C7A6E",
+     "rgb": [
+      124,
+      122,
+      110
+     ],
+     "usage": "The stroke of the meander band."
+    }
+   }
+  },
+  "paper": {
+   "use": "Documents, print, light layouts.",
+   "colors": {
+    "ground": {
+     "value": "#F5F3E9",
+     "hex": "#F5F3E9",
+     "rgb": [
+      245,
+      243,
+      233
+     ],
+     "usage": "Page ground. Night is the default for screens, video and social; paper is for documents and print."
+    },
+    "band": {
+     "value": "#14130E",
+     "hex": "#14130E",
+     "rgb": [
+      20,
+      19,
+      14
+     ],
+     "usage": "The heavy strip that opens or closes a layout: footer band on night, header and footer bands on paper. Text on it is on-band."
+    },
+    "void": {
+     "value": "#0B0A08",
+     "hex": "#0B0A08",
+     "rgb": [
+      11,
+      10,
+      8
+     ],
+     "usage": "Behind the 3D world, video letterbox, end cards, loading veil. The darkest value. Never a text colour."
+    },
+    "text": {
+     "value": "#1B1A14",
+     "hex": "#1B1A14",
+     "rgb": [
+      27,
+      26,
+      20
+     ],
+     "usage": "Headings, wordmark and key lines on ground."
+    },
+    "text-body": {
+     "value": "#2B2A20",
+     "hex": "#2B2A20",
+     "rgb": [
+      43,
+      42,
+      32
+     ],
+     "usage": "Running copy on ground."
+    },
+    "text-secondary": {
+     "value": "#55523F",
+     "hex": "#55523F",
+     "rgb": [
+      85,
+      82,
+      63
+     ],
+     "usage": "Address lines and supporting copy on ground."
+    },
+    "text-muted": {
+     "value": "#6B6858",
+     "hex": "#6B6858",
+     "rgb": [
+      107,
+      104,
+      88
+     ],
+     "usage": "Small capital labels and legal lines on ground. On night this is 4.0:1 on ground, as on the live site: keep it for labels a reader can skip, and use text-body for anything they must read."
+    },
+    "line": {
+     "value": "#CFCBB8",
+     "hex": "#CFCBB8",
+     "rgb": [
+      207,
+      203,
+      184
+     ],
+     "usage": "Hairlines, borders, dividers on ground."
+    },
+    "line-strong": {
+     "value": "#1B1A14",
+     "hex": "#1B1A14",
+     "rgb": [
+      27,
+      26,
+      20
+     ],
+     "usage": "The border of the Enter button on night; the 2 px rule that opens a table on paper."
+    },
+    "terracotta": {
+     "value": "#C25A3A",
+     "hex": "#C25A3A",
+     "rgb": [
+      194,
+      90,
+      58
+     ],
+     "usage": "The accent: the 3 px bar under a header band, short rules, separator dots and stars, the small wreath Nike raises. As text only at 24 px and above; smaller text uses terracotta-text."
+    },
+    "terracotta-text": {
+     "value": "#A4472A",
+     "hex": "#A4472A",
+     "rgb": [
+      164,
+      71,
+      42
+     ],
+     "usage": "Terracotta for small text on ground: kickers and capital labels. Also the single ink of the company stamp on paper."
+    },
+    "gold": {
+     "value": "#E3B15A",
+     "hex": "#E3B15A",
+     "rgb": [
+      227,
+      177,
+      90
+     ],
+     "usage": "The highlight: the word VICTORIA in the motto, hover and pressed states, the focus ring, the marker on the numeral rail, document titles on a band. Reads on night ground, band and void. Never text on paper ground."
+    },
+    "gold-text": {
+     "value": "#8A5F14",
+     "hex": "#8A5F14",
+     "rgb": [
+      138,
+      95,
+      20
+     ],
+     "usage": "Roman numerals and small gold marks on ground."
+    },
+    "bone": {
+     "value": "#E0DECB",
+     "hex": "#E0DECB",
+     "rgb": [
+      224,
+      222,
+      203
+     ],
+     "usage": "The stone colour: emblem and wreath fill, the filled button on night, monument lettering."
+    },
+    "charcoal": {
+     "value": "#14130E",
+     "hex": "#14130E",
+     "rgb": [
+      20,
+      19,
+      14
+     ],
+     "usage": "Text on bone and gold fills."
+    },
+    "on-band": {
+     "value": "#E0DECB",
+     "hex": "#E0DECB",
+     "rgb": [
+      224,
+      222,
+      203
+     ],
+     "usage": "Text and emblem on band."
+    },
+    "button-fill": {
+     "value": "#14130E",
+     "hex": "#14130E",
+     "rgb": [
+      20,
+      19,
+      14
+     ],
+     "usage": "The filled button. On night it is bone, as on the site. The paper value is an addition for light screens: the documents have no buttons."
+    },
+    "button-text": {
+     "value": "#E0DECB",
+     "hex": "#E0DECB",
+     "rgb": [
+      224,
+      222,
+      203
+     ],
+     "usage": "The label on button-fill."
+    },
+    "on-band-muted": {
+     "value": "#A9A796",
+     "hex": "#A9A796",
+     "rgb": [
+      169,
+      167,
+      150
+     ],
+     "usage": "Descriptor, page number and address on band."
+    },
+    "band-pattern": {
+     "value": "#8E8C7C",
+     "hex": "#8E8C7C",
+     "rgb": [
+      142,
+      140,
+      124
+     ],
+     "usage": "The stroke of the meander band."
+    }
+   }
+  }
+ },
+ "note_on_hex": "Where a value is translucent, hex and rgb give the solid colour it makes on its usual ground, so tools without transparency can use it.",
+ "fonts": {
+  "display": {
+   "family": "Cinzel Decorative",
+   "weights": [
+    700,
+    900
+   ],
+   "source": "Google Fonts",
+   "licence": "SIL Open Font License 1.1"
+  },
+  "caps": {
+   "family": "Cinzel",
+   "weights": [
+    400,
+    600,
+    700
+   ],
+   "source": "Google Fonts",
+   "licence": "SIL Open Font License 1.1"
+  },
+  "body": {
+   "family": "Manrope",
+   "weights": [
+    400,
+    500,
+    600
+   ],
+   "source": "Google Fonts",
+   "licence": "SIL Open Font License 1.1"
+  }
+ },
+ "type_styles": [
+  {
+   "group": "Display",
+   "family": "\"Cinzel Decorative\", Cinzel, Georgia, serif",
+   "name": "display-monument",
+   "fontSize": "128px",
+   "lineHeight": 1,
+   "fontWeight": 900,
+   "sample": "NKN",
+   "usage": "The three letters NKN in the display wordmark and as monument lettering in 3D. One to four words at most."
+  },
+  {
+   "group": "Display",
+   "family": "\"Cinzel Decorative\", Cinzel, Georgia, serif",
+   "name": "display-phrase",
+   "fontSize": "26px",
+   "lineHeight": 1.15,
+   "fontWeight": 700,
+   "sample": "Carpe diem.",
+   "usage": "A short Latin phrase standing alone."
+  },
+  {
+   "group": "Capitals",
+   "family": "Cinzel, Georgia, serif",
+   "name": "heading",
+   "fontSize": "30px",
+   "lineHeight": 1.15,
+   "fontWeight": 600,
+   "letterSpacing": "0.08em",
+   "sample": "Victory loves preparation",
+   "usage": "Headings. On the site it scales from 20 px to 30 px with the screen."
+  },
+  {
+   "group": "Capitals",
+   "family": "Cinzel, Georgia, serif",
+   "name": "heading-doc",
+   "fontSize": "18px",
+   "lineHeight": 1.4,
+   "fontWeight": 600,
+   "letterSpacing": "0.2em",
+   "sample": "MASTER SERVICE AGREEMENT",
+   "usage": "Document title on the header band, in gold, capitals."
+  },
+  {
+   "group": "Capitals",
+   "family": "Cinzel, Georgia, serif",
+   "name": "section",
+   "fontSize": "15px",
+   "lineHeight": 1.6,
+   "fontWeight": 600,
+   "letterSpacing": "0.12em",
+   "sample": "FEES",
+   "usage": "Numbered section heading in a document, after a gold Roman numeral."
+  },
+  {
+   "group": "Capitals",
+   "family": "Cinzel, Georgia, serif",
+   "name": "wordmark",
+   "fontSize": "14px",
+   "lineHeight": 1.25,
+   "fontWeight": 700,
+   "letterSpacing": "0.28em",
+   "sample": "NKN PARTNERS",
+   "usage": "The name beside the mark. 14 px in the site header, 20 px on the letterhead. Capitals."
+  },
+  {
+   "group": "Capitals",
+   "family": "Cinzel, Georgia, serif",
+   "name": "enter",
+   "fontSize": "15px",
+   "lineHeight": 1.2,
+   "fontWeight": 600,
+   "letterSpacing": "0.56em",
+   "sample": "ENTER",
+   "usage": "The one-word gate button. Capitals."
+  },
+  {
+   "group": "Capitals",
+   "family": "Cinzel, Georgia, serif",
+   "name": "button",
+   "fontSize": "12.5px",
+   "lineHeight": 1.2,
+   "fontWeight": 700,
+   "letterSpacing": "0.22em",
+   "sample": "BOOK A CALL",
+   "usage": "Filled buttons. Capitals."
+  },
+  {
+   "group": "Capitals",
+   "family": "Cinzel, Georgia, serif",
+   "name": "pill",
+   "fontSize": "12px",
+   "lineHeight": 1.2,
+   "fontWeight": 400,
+   "letterSpacing": "0.22em",
+   "sample": "REPLAY",
+   "usage": "Outlined header controls. Capitals."
+  },
+  {
+   "group": "Capitals",
+   "family": "Cinzel, Georgia, serif",
+   "name": "label",
+   "fontSize": "11px",
+   "lineHeight": 1.4,
+   "fontWeight": 400,
+   "letterSpacing": "0.34em",
+   "sample": "YOUR PARTNERS IN VICTORY",
+   "usage": "Kicker above a heading, in terracotta-text, after a gold numeral. Capitals."
+  },
+  {
+   "group": "Capitals",
+   "family": "Cinzel, Georgia, serif",
+   "name": "label-doc",
+   "fontSize": "12px",
+   "lineHeight": 1.4,
+   "fontWeight": 400,
+   "letterSpacing": "0.3em",
+   "sample": "SERVICE PROVIDER",
+   "usage": "Field labels and the descriptor in documents. Capitals."
+  },
+  {
+   "group": "Capitals",
+   "family": "Cinzel, Georgia, serif",
+   "name": "legal",
+   "fontSize": "10.5px",
+   "lineHeight": 1.4,
+   "fontWeight": 400,
+   "letterSpacing": "0.24em",
+   "sample": "AMAT VICTORIA CURAM",
+   "usage": "Legal line, hints, copy buttons. Capitals."
+  },
+  {
+   "group": "Capitals",
+   "family": "Cinzel, Georgia, serif",
+   "name": "numeral",
+   "fontSize": "14.5px",
+   "lineHeight": 1.2,
+   "fontWeight": 700,
+   "letterSpacing": "0.14em",
+   "sample": "I  II  III  IV  V",
+   "usage": "Roman numerals on the stop rail."
+  },
+  {
+   "group": "Text",
+   "family": "Manrope, \"Helvetica Neue\", Arial, sans-serif",
+   "name": "body",
+   "fontSize": "16px",
+   "lineHeight": 1.6,
+   "fontWeight": 400,
+   "sample": "A growth accelerator studio, named for Nike, the winged Greek goddess of victory.",
+   "usage": "Default running copy."
+  },
+  {
+   "group": "Text",
+   "family": "Manrope, \"Helvetica Neue\", Arial, sans-serif",
+   "name": "caption",
+   "fontSize": "15.5px",
+   "lineHeight": 1.55,
+   "fontWeight": 400,
+   "sample": "Every realm is a war, and victory respects preparation.",
+   "usage": "The line under a heading."
+  },
+  {
+   "group": "Text",
+   "family": "Manrope, \"Helvetica Neue\", Arial, sans-serif",
+   "name": "contact",
+   "fontSize": "16.5px",
+   "lineHeight": 1.45,
+   "fontWeight": 400,
+   "sample": "n@nkn.partners",
+   "usage": "Email and address values."
+  },
+  {
+   "group": "Text",
+   "family": "Manrope, \"Helvetica Neue\", Arial, sans-serif",
+   "name": "doc-body",
+   "fontSize": "14px",
+   "lineHeight": 1.5,
+   "fontWeight": 400,
+   "sample": "This Agreement starts on the Effective Date.",
+   "usage": "Body copy in documents. Weight 600 for the value in a table row."
+  },
+  {
+   "group": "Text",
+   "family": "Manrope, \"Helvetica Neue\", Arial, sans-serif",
+   "name": "doc-small",
+   "fontSize": "12px",
+   "lineHeight": 1.5,
+   "fontWeight": 400,
+   "sample": "RAKEZ Free Zone, Ras Al Khaimah, United Arab Emirates",
+   "usage": "Address and translation lines on a band."
+  }
+ ],
+ "spacing_px": {
+  "space-6": "6px",
+  "space-10": "10px",
+  "space-12": "12px",
+  "space-16": "16px",
+  "space-18": "18px",
+  "space-22": "22px",
+  "space-28": "28px",
+  "space-40": "40px",
+  "space-56": "56px",
+  "space-64": "64px"
+ },
+ "radius": {
+  "radius-none": "0",
+  "radius-round": "50%"
+ },
+ "stroke": {
+  "stroke-hairline": "1px",
+  "stroke-rule": "2px",
+  "stroke-bar": "3px",
+  "stroke-meander": "1.6px"
+ },
+ "motion": {
+  "ease-out": "cubic-bezier(.16,1,.3,1)",
+  "time-fast": "0.2s",
+  "time-medium": "0.6s",
+  "time-slow": "1.1s"
+ },
+ "grain_opacity": 0.06,
+ "meander": {
+  "tile_px": 22,
+  "path": "M0 19.8 H19.8 V2.2 H6.6 V15.4 H13.2 V8.8",
+  "stroke_px": 1.6
+ }
+}
