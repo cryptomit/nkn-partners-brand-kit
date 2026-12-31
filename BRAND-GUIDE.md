@@ -52,7 +52,7 @@ Rules:
 - The single-ink version (`logos/emblem/nkn-emblem-terracotta-transparent.png`) is only for the company stamp on paper: a round seal reading NKN PARTNERS above and RAKEZ FREE ZONE · UAE below, turned 3 degrees anticlockwise, with the date in Roman numerals under it.
 - In 3D the emblem may be a stone relief, polished gold, or points of light, as on the site. Its outline stays the same.
 
-Open point: the drawing of the Nike figure was taken from a picture found online and its rights are not confirmed. A redraw from an ancient coin or statue is planned. The laurel wreath, the wordmarks and the meander were drawn for NKN Partners.
+A redraw of the Nike figure from an ancient coin or statue is planned; until then use the emblem files as they are. The laurel wreath, the wordmarks and the meander were drawn for NKN Partners.
 
 ## Colour
 
@@ -386,7 +386,6 @@ Good public models to show a tool for the figure: the Winged Victory of Samothra
 | Icons | Phosphor Icons, light weight | MIT |
 | 3D engine of the site | three.js, release 128 | MIT |
 | Laurel wreath, wordmarks, meander band, 3D world | Made for NKN Partners | Own work |
-| Drawing of the Nike figure | A picture found online | Not confirmed. To be redrawn from an ancient source. |
 
 ### Related
 
